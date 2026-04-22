@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  lexchain-backend:
+    build: .
+    container_name: lexchain-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - PORT=8000
+    # Add env_file if you have a .env file you want to load
+    # env_file:
+    #   - .env
